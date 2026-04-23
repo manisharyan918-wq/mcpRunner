@@ -1,0 +1,8 @@
+python -m venv env
+env\Scripts\Activate.ps1
+python run_test_BS.py --testfile test.txt
+
+
+pip install python-dotenv langchain-openai mcp-use playwright
+pip install jinja2
+playwright install

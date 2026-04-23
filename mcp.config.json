@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "mcp-playwright",
+      "args": ["--browser", "chromium", "--headful"]
+    },
+    "browserstack": {
+      "url": "wss://cdp.browserstack.com?caps={\"browser\":\"chrome\",\"browserstack.username\":\"BROWSERSTACK_USERNAME\",\"browserstack.accessKey\":\"BROWSERSTACK_ACCESS_KEY\"}"
+    }
+  }
+}
